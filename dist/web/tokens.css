@@ -214,7 +214,7 @@
   /* whatever it is. Higher contrast or reduced transparency: the page, every block and mask opaque. */
   --surface-mask: var(--color-background);
   --surface-mask-floor: 60%;
-  --image-page-opacity-default: 64%;
+  --image-page-opacity-default: 40%;
   --image-page-opacity-min: 40%;
   --image-page-opacity-max: 100%;
   --image-page-opacity-step: 1%;

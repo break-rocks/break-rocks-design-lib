@@ -3,6 +3,18 @@
 Generated from the CHANGELOG of break-rocks-design: per version, the entries that touch what is published here
 (`lib/`, `schemas/`, `registry/widgets.json`, `layouts/platform/`, `examples/`, `dist/web/`). Do not edit by hand.
 
+## v4.3.0 — 2026-11-29
+
+**The page opacity is 40 % by default**, for specs v177.0.0 (D-811, decided by the user on 2026-11-29; README
+§ The page opacity). The image of an appearance shows at 60 % behind the page of a universe for a reader who never
+chose a page opacity (36 % before). Minor: a token value changes, no token added or removed; the range (40 % to
+100 % by 1 %) is unchanged and a value a reader already chose stays as it is.
+
+- `image.page.opacity.default` (`tokens/themes/socle.json`): **0.4** (0.64 before); CSS
+  `--image-page-opacity-default` 40 %, `BrImageShows.pageOpacityDefault` 0.4 (Dart, Swift, Kotlin).
+- Deprecated, still resolving to the default: `image.subtle.page` 0.4 and `image.subtle.image` 0.6
+  (`--image-subtle-page-opacity`, `--image-subtle-opacity`, `BrImageShows.subtlePage`, `subtleImage`).
+
 ## v4.2.0 — 2026-11-08
 
 **The layout library no longer requires the live line**, for specs v99.0.0 (D-293, contracts/layouts.md

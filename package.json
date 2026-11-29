@@ -1,6 +1,6 @@
 {
   "name": "@breakrocks/design-lib",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "private": false,
   "description": "The public subset of the break.rocks design system: the shared libraries of the themes and the layouts, their schemas, the widget registry, the platform layouts, examples and the web tokens. Generated from break-rocks-design; consumed as a git submodule, never published to npm.",
   "license": "MIT",

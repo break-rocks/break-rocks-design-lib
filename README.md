@@ -1,6 +1,6 @@
 # break-rocks-design-lib
 
-> **Generated from break-rocks-design v4.2.0. Do not edit by hand**: every change is made in the design system
+> **Generated from break-rocks-design v4.3.0. Do not edit by hand**: every change is made in the design system
 > and comes here with its next version (`scripts/publish-lib.mjs` there). Issues and pull requests here are not
 > merged.
 
@@ -24,7 +24,7 @@ Vite) or `tsc` with `allowImportingTsExtensions`. Mount it as a git submodule pi
 
 ```sh
 git submodule add https://github.com/break-rocks/break-rocks-design-lib.git design-lib
-git -C design-lib checkout v4.2.0
+git -C design-lib checkout v4.3.0
 ```
 
 ```ts

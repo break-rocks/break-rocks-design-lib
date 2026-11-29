@@ -1430,14 +1430,14 @@ export const veil = {
  */
 export const imageShows = {
   "page": {
-    "default": 0.64,
+    "default": 0.4,
     "min": 0.4,
     "max": 1,
     "step": 0.01
   },
   "subtle": {
-    "image": 0.36,
-    "page": 0.64
+    "image": 0.6,
+    "page": 0.4
   },
   "through": {
     "block": {
